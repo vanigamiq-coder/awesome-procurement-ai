@@ -37,3 +37,8 @@ Curated list of **open-source** procurement, RFQ, supplier-management and sourci
 ### Contributing
 
 Open a PR to add a **public, non-commercial or open-source** project that genuinely fits procurement/RFQ/sourcing automation. One line, a real repo link, no vendor marketing. We keep the list honest and deduplicated.
+
+- [xxxGalaxy/InquiryDesk](https://github.com/xxxGalaxy/InquiryDesk) — Local RFQ automation for foreign-trade sales teams: parses inquiry emails, recalculates base price by a valid price list on quantity changes, drafts English replies; amounts computed by code, every outbound reply human-reviewed.
+- - [Rahul2899/po-exception-agent](https://github.com/Rahul2899/po-exception-agent) — Plumbline: purchase-order exception agent that matches supplier email/PDF confirmations to the PO in the ERP, books verifiable confirmations and drafts supplier queries on missing detail.
+  - - [rupeshpanda/enterprise-a2a-po-status-lab](https://github.com/rupeshpanda/enterprise-a2a-po-status-lab) — Buyer and supplier AI agents exchange live purchase-order status over the Agent2Agent (A2A) protocol without either side exposing its ERP.
+    - - [sumeet2007-code/sourcebridge](https://github.com/sumeet2007-code/sourcebridge) — AI-powered Indian B2B product-sourcing platform connecting Indian manufacturers to global buyers; server-side AI matching with a deterministic fallback that never fabricates certifications or prices.
