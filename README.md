@@ -17,6 +17,11 @@ Curated list of **open-source** procurement, RFQ, supplier-management and sourci
 - [B2bBridge/b2b-procurement-portal](https://github.com/B2bBridge/b2b-procurement-portal) — Serverless digital procurement portal: RFQ automation, bid comparison, supplier management.
 - [aws-samples/sample-multi-agent-procure-to-pay](https://github.com/aws-samples/sample-multi-agent-procure-to-pay) — Multi-agent procure-to-pay reference (8 autonomous agents) on AWS Bedrock AgentCore.
 - [rakesh-itnal/Multi-agent-RAG-Procurement-Audit](https://github.com/rakesh-itnal/Multi-agent-RAG-Procurement-Audit) — RAG-powered multi-agent AI for procurement document analysis and audit.
+- [yassinshebl/qamh-service-desk](https://github.com/yassinshebl/qamh-service-desk) — Internal procurement service desk for Qamh Foods built twice (n8n no-code vs a Python + LangChain agent with 3 typed tools and per-conversation memory) to compare the two approaches directly.
+- [raizo07/kobara-agent](https://github.com/raizo07/kobara-agent) — Audit-first procurement agent for small market vendors on Celo: capped session wallet, a proof-of-human wholesale gate, and onchain delivery confirmation.
+- [amossyc/RFQ_App](https://github.com/amossyc/RFQ_App) — End-to-end RFQ workflow automation for a customer procurement portal (Outlook → export → fill from a pricelist → import → reply), with the human always reviewing and submitting.
+- [moatazsaad/ai-operations-automation-agent](https://github.com/moatazsaad/ai-operations-automation-agent) — Plain-English procurement questions answered from SQL, never the model (deterministic-numbers procurement Q&A).
+- [MjeedMalki/rfq-to-crm-automation](https://github.com/MjeedMalki/rfq-to-crm-automation) — n8n + LLM + OCR workflow that turns RFQ emails (including scanned attachments) into validated, deduplicated Zoho CRM records.
 
 ## Agent frameworks that power procurement automation
 
