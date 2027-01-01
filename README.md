@@ -11,6 +11,7 @@ Curated list of **open-source** procurement, RFQ, supplier-management and sourci
 >  
 >   - ## RFQ / sourcing automation
 >  
+> - [Supplier Quote Diff](https://github.com/huanghe0932-rgb/superstorm-skills/tree/main/skills/supplier-quote-diff) — Compare two revisions of a supplier CSV by SKU and flag changed units or currencies before calculating price differences.
 > - - [mbs20/procureflow](https://github.com/mbs20/procureflow) — Open-source RFQ comparison and deterministic procurement decision engine with evidence-backed documentation.
 >   - - [mrazprojects/procureflow](https://github.com/mrazprojects/procureflow) — AI-assisted RFQ evaluation and supplier comparison system (Python/Streamlit).
 >     - - [started12/AI-Procurement-Automation](https://github.com/started12/AI-Procurement-Automation) — End-to-end AI procurement automation on n8n (RFQ generation, supplier comparison).
